@@ -12,7 +12,7 @@ function render(n){
   if(!f||document.getElementById('kp-vc'))return;
   var box=document.createElement('div');box.id='kp-vc';
   box.style.cssText='margin-top:16px;display:flex;flex-direction:column;align-items:center;gap:7px';
-  if(window.innerWidth<=700)box.style.paddingBottom='76px';
+  if(window.innerWidth<=700)box.style.paddingBottom='150px';
   var chip=document.createElement('span');
   chip.style.cssText='display:inline-flex;align-items:center;gap:8px;padding:7px 16px;border-radius:999px;background:rgba(214,168,79,.08);border:1px solid rgba(214,168,79,.28);color:var(--gold2,#f1d38b);font-size:.85rem;font-weight:700';
   chip.innerHTML='<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></svg>';
