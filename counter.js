@@ -20,7 +20,6 @@ function render(n){
   chip.appendChild(num);
   var note=document.createElement('span');
   note.style.cssText='font-size:.72rem;color:var(--mut,#9aa3b0);opacity:.85';
-  note.textContent='عدّاد مجهول: من غير كوكيز ولا بيانات شخصية، والجهاز بيتحسب مرة واحدة في اليوم.';
   box.appendChild(chip);box.appendChild(note);f.appendChild(box);
 }
 function run(){
